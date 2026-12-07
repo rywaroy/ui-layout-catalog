@@ -1,0 +1,1 @@
+{"purposes":[{"name":"付款回执","count":1,"variants":[{"name":"付款卡和确认区","project":"Wave","title":"Payment Confirmation","task":"核对付款状态和回执摘要","regions":"单栏｜主 图文→末尾操作","analysis":"layouts/web/客户页/付款回执/付款卡和确认区/wave-110-web/analysis.md","html":"layouts/web/客户页/付款回执/付款卡和确认区/wave-110-web/layout.html"}]}]}

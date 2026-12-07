@@ -1,0 +1,1 @@
+{"purposes":[{"name":"活动中心","count":1,"variants":[{"name":"消息列表和类别分栏","project":"Twitter","title":"Notifications","task":"在全部、已验证或提及通知之间切换","regions":"主3栏｜主 标题；主.1 列表；主.2 前置导航→列表；主.3 表单→列表","analysis":"layouts/web/通知页/活动中心/消息列表和类别分栏/twitter-183-web/analysis.md","html":"layouts/web/通知页/活动中心/消息列表和类别分栏/twitter-183-web/layout.html"}]}]}

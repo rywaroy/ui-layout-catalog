@@ -1,0 +1,24 @@
+# Automobile and Fuel
+
+CRED iOS，iOS App，截图 92。H5 参考，覆盖截图可见区域。[原图](https://design.aroyna.com/resources/51ae5d42-0aa4-4fb4-bc7b-c0daee0a484e.webp)
+
+## 用途与归类
+
+查阅分类总额和各商户消费。账单 → 消费类别详情 → 支出总额及商户流水。
+
+## 布局顺序
+
+标题 → 金额行 → 流水行
+
+| 区块及位置 | 可见文案或字段 | 操作或状态 | 区块关系 |
+| --- | --- | --- | --- |
+| 金额行 | Total Spends,Example amount | 比较费用金额或信息字段 | 字段与对应值在左右端对齐 |
+| 流水行 | Merchant A,Example amount / Merchant B,Example amount / Merchant C,Example amount | 核对付款或账户记录 | 名称和对应金额或状态分列 |
+
+## 可复用细节
+
+字段与对应值在左右端对齐。名称和对应金额或状态分列。
+
+## 待验证
+
+实名、证件、账单、车辆编号与付款资料以静态示意或占位呈现。

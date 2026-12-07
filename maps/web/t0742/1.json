@@ -1,0 +1,1 @@
+{"purposes":[{"name":"站点速度","count":1,"variants":[{"name":"URL参数和测试说明","project":"Cloudflare","title":"Observatory","task":"选定页面与测试位置并开始测速","regions":"主2栏｜主.1 导航栏；主.2 表单","analysis":"layouts/web/评估/站点速度/URL参数和测试说明/cloudflare-94-web/analysis.md","html":"layouts/web/评估/站点速度/URL参数和测试说明/cloudflare-94-web/layout.html"}]}]}

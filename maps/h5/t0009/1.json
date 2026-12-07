@@ -1,0 +1,1 @@
+{"purposes":[{"name":"Web","count":1,"variants":[{"name":"ScannerAndDevices","project":"Slowly","title":"Slowly Web","task":"通过扫码取景区连接网页版并查看已登录设备","regions":"单栏｜主 图文→末尾操作","analysis":"layouts/h5/Connection/Web/ScannerAndDevices/slowly-115-ios/analysis.md","html":"layouts/h5/Connection/Web/ScannerAndDevices/slowly-115-ios/layout.html"}]}]}

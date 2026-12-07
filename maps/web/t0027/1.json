@@ -1,0 +1,1 @@
+{"purposes":[{"name":"Database","count":1,"variants":[{"name":"SchemaGraph","project":"Supabase","title":"Schema Visualizer","task":"浏览同一画布里的表结构及字段","regions":"主2栏｜主 标题；主.1 列表；主.2 工作画布","analysis":"layouts/web/Visualization/Database/SchemaGraph/supabase-132-web/analysis.md","html":"layouts/web/Visualization/Database/SchemaGraph/supabase-132-web/layout.html"}]}]}

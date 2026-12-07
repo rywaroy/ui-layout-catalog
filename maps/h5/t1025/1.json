@@ -1,0 +1,1 @@
+{"purposes":[{"name":"扫码登录","count":1,"variants":[{"name":"黑底取景与指引","project":"Telegram","title":"Scan QR Code","task":"读取登录说明并定位二维码取景框","regions":"单栏｜主 媒体→末尾操作","analysis":"layouts/h5/设备/扫码登录/黑底取景与指引/telegram-254-ios/analysis.md","html":"layouts/h5/设备/扫码登录/黑底取景与指引/telegram-254-ios/layout.html"}]}]}

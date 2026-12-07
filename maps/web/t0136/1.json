@@ -1,0 +1,1 @@
+{"purposes":[{"name":"pipeline","count":1,"variants":[{"name":"summary-table","project":"Grain","title":"Deals","task":"查看销售机会汇总并按管道筛选","regions":"主2栏｜主.1 导航栏；主.2 搜索→卡片→表格","analysis":"layouts/web/deals/pipeline/summary-table/grain-210-web/analysis.md","html":"layouts/web/deals/pipeline/summary-table/grain-210-web/layout.html"}]}]}

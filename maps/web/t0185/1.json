@@ -1,0 +1,1 @@
+{"purposes":[{"name":"library","count":1,"variants":[{"name":"empty-saved-filters","project":"Jira","title":"Filters","task":"检查当前账号保存的筛选条件","regions":"单栏｜主 前置导航→图文→末尾操作","analysis":"layouts/web/filters/library/empty-saved-filters/jira-305-web/analysis.md","html":"layouts/web/filters/library/empty-saved-filters/jira-305-web/layout.html"}]}]}

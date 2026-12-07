@@ -1,0 +1,24 @@
+# Applicant notes · Split view
+
+Folk Web，web，截图 258。Web 参考，覆盖截图可见区域。[原图](https://design.aroyna.com/resources/be881773-c04b-4cb8-b692-afb7eef253cd.webp)
+
+## 用途与归类
+
+在联系人列表中浏览已保存的备注和附件。详情 → 联系人笔记 → 列表与附件预览侧栏。
+
+## 布局顺序
+
+全局导航与工作区 → 标题 → 表格 → 侧栏
+
+| 区块及位置 | 可见文案或字段 | 操作或状态 | 区块关系 |
+| --- | --- | --- | --- |
+| 表格 | Name,Email,Job title,Status / Example candidate,applicant@example.org,Product Designer,In progress | 可见内容或操作 | 数据按统一列轴对齐 |
+| 侧栏 | Notes · Example note · Image attachment | 可见内容或操作 | 与主工作区并排放置 |
+
+## 可复用细节
+
+数据按统一列轴对齐。与主工作区并排放置。
+
+## 待验证
+
+联络信息、邮件正文、域名、图表和组织资料使用示例或占位。群发、导入、验证和权限变更待验证。

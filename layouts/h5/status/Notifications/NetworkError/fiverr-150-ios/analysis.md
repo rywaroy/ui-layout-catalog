@@ -1,0 +1,24 @@
+# Notifications
+
+Fiverr iOS，iOS App，截图 150。H5 参考，覆盖截图可见区域。[原图](https://design.aroyna.com/resources/969eff40-788b-4502-8d37-eb3137ca91b1.webp)
+
+## 用途与归类
+
+查看网络错误提示并重新载入。Status → Notifications → NetworkError。
+
+## 布局顺序
+
+标题 → 主视觉 → 按钮 → 主导航
+
+| 区块及位置 | 可见文案或字段 | 操作或状态 | 区块关系 |
+| --- | --- | --- | --- |
+| 主视觉 | Check your internet connection | 识别本期主题 | 纵向主图底部叠加主题和日期 |
+| 按钮 | Refresh | 打开对应操作 | 动作以按钮呈现 |
+
+## 可复用细节
+
+纵向主图底部叠加主题和日期。动作以按钮呈现。
+
+## 待验证
+
+服务作品、头像、视频和订单计时为静态示意，账号、联系和支付字段留空。

@@ -1,0 +1,24 @@
+# Report an Incident
+
+Employment Hero Web，web，截图 437。Web 参考，覆盖截图可见区域。[原图](https://design.aroyna.com/resources/b1a1d257-9e36-4570-a8d6-020f1aa64a73.webp)
+
+## 用途与归类
+
+记录受影响人员、日期、地点及实情。表单页 → 事故报告 → 人员和详细情况。
+
+## 布局顺序
+
+页头 → 主导航 → 标题 → 输入 → 编辑
+
+| 区块及位置 | 可见文案或字段 | 操作或状态 | 区块关系 |
+| --- | --- | --- | --- |
+| 输入 | Affected person / Incident type / Date / Time / Incident location / State | 填写资料 | 字段标签置于输入框上方 |
+| 编辑 | Incident Description | 输入长文、格式或说明 | 有边框的正文区域保持独立信息层级 |
+
+## 可复用细节
+
+字段标签置于输入框上方。有边框的正文区域保持独立信息层级。
+
+## 待验证
+
+人员、报表数值及表单采用示例；图表、媒体和上传流程为静态版式参考。

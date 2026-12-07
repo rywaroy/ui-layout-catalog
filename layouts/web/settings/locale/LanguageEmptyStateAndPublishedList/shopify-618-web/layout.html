@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Languages · Web 布局</title><style>*{box-sizing:border-box}body{margin:0;background:#f5f5f5;color:#1f1f1f;font:15px/24px system-ui,sans-serif}main,footer{width:min(100%,480px);margin:auto;padding:16px}main{min-height:78svh;display:flex;flex-direction:column;gap:16px}h1{font-size:24px;line-height:32px;margin:0}h2{font-size:18px;line-height:26px;margin:0}h3{font-size:16px;margin:0}p{margin:0}a,button{color:#0958d9}button,input,select{font:inherit;min-height:44px;border:1px solid #898989;background:white;border-radius:8px;padding:6px 12px;min-width:0}button.primary{background:#0958d9;color:white;border-color:#0958d9}.center{text-align:center}.bar,.row{display:flex;align-items:center;justify-content:space-between;gap:12px}.row{background:white;padding:10px 12px;border-bottom:1px solid #ececec}.panel{padding:16px;background:white;border:1px solid #ececec;border-radius:12px;display:grid;gap:8px}.fields{display:grid;gap:12px}.fields label{display:grid;gap:4px}.bottom{margin-top:auto;display:grid;gap:8px}.media{background:#e0e9f7;border-radius:12px;aspect-ratio:16/9}.device{aspect-ratio:9/16;width:min(68%,232px);margin:auto}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.hint,small{color:#595959}.rail{display:flex;justify-content:space-around;gap:8px;padding:12px;border-block:1px solid #ececec;background:white}.chip{border-radius:20px;background:white;padding:4px 10px}.hero{margin:-16px -16px 0;padding:24px 16px;background:#e0e9f7;display:grid;gap:16px}.hero input{width:100%}footer{font-size:12px}
+:root{--ink:#243832;--brand:#246654;--line:#d4e1da;--paper:#fff;--muted:#edf4ee}
+body{background:#e8f0eb;color:var(--ink);font:15px/1.45 system-ui,sans-serif}
+main,footer{width:min(100%,1270px)}
+main{min-height:0;display:block}a{color:var(--brand)}
+.screen{background:#f8fbf8;min-height:650px;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+header{padding:22px 28px;border-bottom:1px solid var(--line);background:white}
+header h1{font-family:Georgia,serif;font-size:29px}
+.content{padding:18px 24px;display:grid;gap:12px}
+.narrow .content{max-width:670px;margin:auto}
+.band{display:grid;gap:12px;align-items:start}
+.band.two{grid-template-columns:minmax(0,3fr) minmax(0,2fr)}
+.band.three{grid-template-columns:minmax(0,3fr) minmax(120px,1.3fr) minmax(0,2fr)}
+.band.navband{grid-template-columns:minmax(155px,1fr) minmax(0,3fr)}
+.band.equal{grid-template-columns:repeat(2,minmax(0,1fr))}
+.band.mapband{grid-template-columns:minmax(190px,1fr) minmax(0,2fr)}
+.band.authband{grid-template-columns:repeat(2,minmax(0,1fr))}
+.column{display:grid;gap:10px;min-width:0}
+.panel{padding:13px;gap:8px;min-width:0;border-color:var(--line);border-radius:9px}
+.panel + .panel{margin:0}
+.panel ul{list-style:none;padding:0;margin:0}
+.panel li{padding:8px;border-bottom:1px solid var(--line)}
+.panel li:last-child{border-bottom:0}
+.进度 ul{display:flex;gap:18px;color:var(--brand);border-top:3px solid var(--brand)}
+.导航 li:first-child{background:var(--muted);border-radius:5px;font-weight:650}
+.动作,.筛选{display:flex;flex-wrap:wrap;gap:7px}
+.动作 button,.筛选 button{min-height:34px;border:1px solid var(--line);border-radius:6px;color:var(--ink)}
+.动作 button:last-child{background:var(--brand);color:white;border-color:var(--brand)}
+.字段 label,.上传 label{display:grid;gap:4px}
+.字段 input,.上传 input{width:100%;border-color:var(--line);min-height:36px}
+.choice{display:flex;align-items:center;gap:9px;padding:8px;border:1px solid var(--line);border-radius:6px}
+.choice input{min-height:0;accent-color:var(--brand)}
+.结果{text-align:center;justify-items:center;padding:36px 12px}.结果 span{color:var(--brand);font-size:25px}
+.宫格,.指标{grid-template-columns:repeat(auto-fit,minmax(100px,1fr))}
+.宫格 article,.指标 article{border:1px solid var(--line);padding:13px;border-radius:7px;background:var(--muted)}
+.表格{display:block;overflow:auto}table{width:100%;border-collapse:collapse;white-space:nowrap;font-size:13px}
+caption{text-align:left;font-weight:700;margin-bottom:8px}th,td{text-align:left;padding:9px;border-bottom:1px solid var(--line)}
+th{background:var(--muted)}.blank{display:block;width:55%;height:5px;border-radius:8px;background:#d9e8df}
+.日历{display:block;overflow:auto}
+.calendar{display:grid;grid-template-columns:46px minmax(240px,1fr);font-size:11px}
+.cal-track{display:grid;grid-template-columns:repeat(var(--cols),minmax(0,1fr))}
+.cal-track b{min-height:27px;text-align:center;background:var(--muted);padding:5px}
+.cal-labels{display:grid;align-self:end;text-align:center}.cal-labels span,.gridlines>div{height:37px;padding:4px;border:1px solid var(--line)}
+.gridlines i{display:block;height:24px;background:#a8d1bd;border-radius:4px}
+.gridlines div:nth-child(4n) i{background:#efc99f}
+.折线 svg,.柱图 svg{width:100%;height:158px;fill:#4c8d73}
+.折线 path,.柱图 path{fill:none;stroke:var(--line)}
+.折线 polyline{fill:none;stroke:#26755c;stroke-width:2}
+.拼图{grid-template-columns:2fr 1fr;grid-auto-rows:100px}
+.拼图 figure,.visual{margin:0;background:linear-gradient(140deg,#d8e6d1,#9dbda8,#79a392);color:#183e31;padding:12px;border-radius:7px;display:grid;align-items:end;font-weight:650}
+.拼图 figure:first-child{grid-row:span 2}
+.visual{min-height:150px}.authband .媒体 .visual{min-height:440px}
+.首页 .主视觉 .visual{min-height:240px;font-family:Georgia,serif;font-size:36px}
+.drop{min-height:105px;border:1px dashed #80a695;padding:12px}
+.map{min-height:310px;position:relative;border-radius:7px;background:linear-gradient(54deg,transparent 53%,#9ac8cc 54% 63%,transparent 64%),repeating-linear-gradient(122deg,#dce9d9 0 18px,white 19px 20px)}
+.map i{position:absolute;width:10px;height:10px;background:var(--brand);border-radius:50%;top:35%;left:29%;outline:2px solid white}
+.map i:nth-child(2){top:53%;left:56%}.map i:nth-child(3){top:68%;left:38%}
+.map strong{position:absolute;bottom:8px;left:8px;background:white;padding:4px}
+.手机{display:flex;justify-content:center}.手机 .device{height:270px;width:142px;background:#cfe4d6;border:6px solid var(--ink);border-radius:19px;padding:12px;align-content:center}
+@media(max-width:720px){main,footer{padding:8px}.band.two,.band.three,.band.navband,.band.equal,.band.mapband,.band.authband{grid-template-columns:1fr}.content{padding:10px}.authband .媒体 .visual{min-height:160px}}
+
+:root{--ink:#342c41;--brand:#765787;--line:#e2d8e7;--muted:#f3edf6}
+body{background:#ece7f0}.screen{background:#fdfaff}
+.dashboard-wrap{display:grid;grid-template-columns:145px minmax(0,1fr)}.dashboard-nav{background:#ede6f0;border-right:1px solid var(--line);padding:15px 10px;display:grid;align-content:start;gap:6px;font-size:13px}.dashboard-nav span{padding:5px;border-radius:5px}.dashboard-nav span:first-child{background:white;font-weight:650}
+.band.canvas{grid-template-columns:minmax(155px,1fr) minmax(0,3fr)}
+.band.detailband{grid-template-columns:minmax(0,3fr) minmax(150px,1.3fr)}
+.notice,.format{background:var(--muted);padding:8px;border-radius:5px}
+.events{margin:5px 10px;padding:0 0 0 18px;border-left:2px solid #b49bc3;list-style:none}.events li{position:relative;padding:8px}.events li::before{content:"";position:absolute;left:-24px;top:14px;width:9px;aspect-ratio:1;border-radius:50%;background:#9474a5}
+.趋势格,.图库{grid-template-columns:repeat(auto-fit,minmax(140px,1fr))}.趋势格 article,.图库 article{border:1px solid var(--line);border-radius:7px;overflow:hidden;font-size:13px}.趋势格 article{padding:9px}.趋势格 svg{width:100%;height:66px;display:block}
+.图库 i{display:block;aspect-ratio:1.6;background:linear-gradient(145deg,#d8c3da,#ae94bf 50%,#8f90b3)}.图库 article:nth-child(even) i{background:linear-gradient(140deg,#e5d5bf,#c2adc8,#8d9fb8)}.图库 strong{display:block;padding:7px}
+.store-nav{padding:10px;background:#f3edf6}.store-hero,.desktop-preview{background:radial-gradient(ellipse at 20% 10%,#ddbbb9,transparent 55%),linear-gradient(135deg,#a28db6,#6e6b95);color:white;min-height:210px;display:grid;place-content:center;text-align:center;font-size:23px;font-weight:bold;border-radius:7px}.store-preview article{padding:10px;border:1px solid var(--line);margin-top:5px}
+.文编 label,.查询板 label,.会话 label{display:grid;gap:6px}.文编 textarea,.查询板 textarea{width:100%;min-height:138px;padding:9px;font:inherit;border:1px solid var(--line);border-radius:6px}
+.ratio{height:9px;background:linear-gradient(90deg,#8e72a8 0 68%,#ebe0f2 68%);border-radius:8px}
+.可编表{display:block;overflow:auto}.editable td{padding:4px}.editable input{min-height:31px;width:100%;border-color:var(--line);font-size:12px}
+.query-row{display:flex;gap:7px}.query-row label{display:grid;gap:4px;min-width:0}.query-row input{width:100%}
+.ring{width:100px;aspect-ratio:1;border-radius:50%;background:radial-gradient(circle,#fff 55%,transparent 56%),conic-gradient(#8f6ca2 0 72%,#e1d2e9 72%);margin:auto}
+.devices{display:grid;grid-template-columns:3fr 1fr;gap:9px}.设备 .device,.devices .device{width:min(100%,207px);border:6px solid #3b344c;border-radius:20px;background:#f2ebf5;padding:9px;height:320px}.device p{margin:5px;padding:6px;background:#e3d8ec;border-radius:5px}
+.标签组{display:flex;flex-wrap:wrap}.tag{padding:4px 8px;border-radius:15px;background:#eee3f1}
+.receipt{width:min(100%,220px);padding:20px 10px;margin:auto;background:#fffcf7;box-shadow:0 2px 10px #44335e26;font:12px monospace}.receipt p{display:flex;justify-content:space-between;padding:6px;border-bottom:1px dotted #af9aad}
+.qr{margin:0}.qr div{width:110px;aspect-ratio:1;background:repeating-conic-gradient(#735d80 0 25%,#f3edf6 0 50%) 0/15px 15px}
+.code{background:#eee6f4;padding:9px 9px 9px 30px;margin:0}.code li{padding:5px}
+.email{padding:15px;background:#f2e9f4;border-radius:7px;display:grid;gap:9px}.email button{background:var(--brand);color:white;border:0}.message{padding:9px;background:#eee4f0;border-radius:7px;margin-bottom:6px}
+@media(max-width:720px){.dashboard-wrap,.band.canvas,.band.detailband{grid-template-columns:1fr}.dashboard-nav{display:flex;flex-wrap:wrap}}
+</style></head><body><main><div class="screen "><header><h1>Languages</h1></header><div class="dashboard-wrap"><nav class="dashboard-nav" aria-label="Store administration"><span>Home</span><span>Orders</span><span>Products</span><span>Customers</span><span>Content</span><span>Analytics</span><span>Marketing</span><span>Settings</span></nav><div class="content"><section class="panel 结果" aria-label="结果"><span aria-hidden="true">●</span><strong>Speak your customers’ language</strong></section><section class="panel 动作" aria-label="动作"><button type="button">Add language</button></section><section class="panel 列表" aria-label="列表"><ul><li>Published languages</li><li>English</li><li>Translation app</li></ul></section></div></div></div></main><footer><a href="analysis.md">页面分析</a> · <a href="https://design.aroyna.com/resources/dd9b0dcd-c175-4509-8a50-c8e2ff13a27b.webp">原图</a></footer></body></html>

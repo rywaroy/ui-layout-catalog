@@ -1,0 +1,1 @@
+{"purposes":[{"name":"lock-screen","count":1,"variants":[{"name":"clock-and-payment-widget","project":"Toss","title":"锁屏快捷组件：时钟和支付入口","task":"查看锁屏时间并从小组件打开支付入口","regions":"单栏｜主 列表","analysis":"layouts/h5/platform/lock-screen/clock-and-payment-widget/toss-94-ios/analysis.md","html":"layouts/h5/platform/lock-screen/clock-and-payment-widget/toss-94-ios/layout.html"}]}]}

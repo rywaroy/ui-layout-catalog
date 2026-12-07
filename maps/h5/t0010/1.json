@@ -1,0 +1,1 @@
+{"purposes":[{"name":"Invitations","count":1,"variants":[{"name":"VerificationGate","project":"Slack","title":"Invitations to connect","task":"在邀请列表切换收发标签并按提示验证邮箱","regions":"单栏｜主 标签切换→图文→末尾操作","analysis":"layouts/h5/Connections/Invitations/VerificationGate/slack-314-ios/analysis.md","html":"layouts/h5/Connections/Invitations/VerificationGate/slack-314-ios/layout.html"}]}]}

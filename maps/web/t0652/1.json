@@ -1,0 +1,1 @@
+{"purposes":[{"name":"Webhook事件模拟","count":1,"variants":[{"name":"事件和样例消息发送","project":"Clerk","title":"Webhook Testing","task":"选择样例事件并发送测试消息","regions":"主2栏｜主.1 导航栏；主.2 表单","analysis":"layouts/web/测试/Webhook事件模拟/事件和样例消息发送/clerk-221-web/analysis.md","html":"layouts/web/测试/Webhook事件模拟/事件和样例消息发送/clerk-221-web/layout.html"}]}]}

@@ -1,0 +1,1 @@
+{"purposes":[{"name":"流水导入反馈","count":1,"variants":[{"name":"内联红色错误块","project":"Wave","title":"Review Statement Upload","task":"定位导入错误和对应文件条件","regions":"主2栏｜主 标题；主.1 列表；主.2 列表→表单→末尾操作","analysis":"layouts/web/异常页/流水导入反馈/内联红色错误块/wave-280-web/analysis.md","html":"layouts/web/异常页/流水导入反馈/内联红色错误块/wave-280-web/layout.html"}]}]}

@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>指标探索：横向对比图与配置栏 · Web 布局</title><style>*{box-sizing:border-box}body{margin:0;background:#f5f5f5;color:#1f1f1f;font:15px/24px system-ui,sans-serif}main,footer{width:min(100%,480px);margin:auto;padding:16px}main{min-height:78svh;display:flex;flex-direction:column;gap:16px}h1{font-size:24px;line-height:32px;margin:0}h2{font-size:18px;line-height:26px;margin:0}h3{font-size:16px;margin:0}p{margin:0}a,button{color:#0958d9}button,input,select{font:inherit;min-height:44px;border:1px solid #898989;background:white;border-radius:8px;padding:6px 12px;min-width:0}button.primary{background:#0958d9;color:white;border-color:#0958d9}.center{text-align:center}.bar,.row{display:flex;align-items:center;justify-content:space-between;gap:12px}.row{background:white;padding:10px 12px;border-bottom:1px solid #ececec}.panel{padding:16px;background:white;border:1px solid #ececec;border-radius:12px;display:grid;gap:8px}.fields{display:grid;gap:12px}.fields label{display:grid;gap:4px}.bottom{margin-top:auto;display:grid;gap:8px}.media{background:#e0e9f7;border-radius:12px;aspect-ratio:16/9}.device{aspect-ratio:9/16;width:min(68%,232px);margin:auto}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.hint,small{color:#595959}.rail{display:flex;justify-content:space-around;gap:8px;padding:12px;border-block:1px solid #ececec;background:white}.chip{border-radius:20px;background:white;padding:4px 10px}.hero{margin:-16px -16px 0;padding:24px 16px;background:#e0e9f7;display:grid;gap:16px}.hero input{width:100%}footer{font-size:12px}
+main,footer{width:min(100%,1360px)}
+body{background:#f8f9f8;color:#202921}
+button.primary{background:#242926;border-color:#242926}
+.split,.studio,.insight,.docs{display:grid;gap:16px;align-items:start}
+.split{grid-template-columns:repeat(2,minmax(0,1fr))}
+.studio{grid-template-columns:185px minmax(0,1fr)}
+.insight{grid-template-columns:minmax(0,1fr) 235px}
+.docs{grid-template-columns:195px minmax(0,1fr) 185px}
+.studio>section,.insight>section,.split>section,.docs>article{min-width:0;display:grid;gap:12px}
+.center{width:min(100%,650px);margin:26px auto;display:grid;gap:14px}
+.chart{background:repeating-linear-gradient(#fff 0 38px,#ecf0ee 38px 39px);height:180px}
+.trend{background:linear-gradient(#89aed9,#e7f2f9);height:100%;clip-path:polygon(0 60%,10% 48%,21% 45%,32% 53%,43% 37%,54% 45%,67% 36%,76% 43%,88% 29%,100% 35%,100% 100%,0 100%)}
+.bars{display:flex;align-items:end;gap:5px}
+.bars span{flex:1;background:#56886c;max-width:24px}
+.comparison .row>span:last-child{flex:1}
+.series i{display:block;height:10px;background:#7396de;margin:3px 0}
+.series i:nth-child(even){background:#d9897b}
+.heat{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:2px}
+.heat span{text-align:center;padding:6px}
+table{border-collapse:collapse;background:white;width:100%}
+th,td{text-align:left;border-bottom:1px solid #eee;padding:8px}
+pre{white-space:pre-wrap}
+textarea{min-height:100px;width:100%;font:inherit}
+.rail{flex-wrap:wrap}
+@media(max-width:800px){.split,.insight,.studio,.docs{grid-template-columns:1fr}}
+</style></head><body><main><div class="row"><span>Steep</span><span>示例工作区</span></div><div class="studio"><section><div class="row"><span>首页</span><span>›</span></div><div class="row"><span>报表</span><span>›</span></div><div class="row"><span>指标</span><span>›</span></div><div class="row"><span>团队</span><span>›</span></div><div class="row"><span>设置</span><span>›</span></div></section><section><h1>用户转化率</h1><div class="row"><span>指标概览</span><span><nav class="rail" aria-label="主导航"><span>探索</span><span>关于</span><span>评论</span><span>编辑</span></nav></span></div><div class="insight"><section><section class="panel"><h2>分组比较</h2><div class="comparison"><div class="row"><span>月份 A</span><span><div class="series"><i style="width:88%"></i><i style="width:65%"></i></div></span></div><div class="row"><span>月份 B</span><span><div class="series"><i style="width:65%"></i><i style="width:75%"></i></div></span></div><div class="row"><span>月份 C</span><span><div class="series"><i style="width:74%"></i><i style="width:52%"></i></div></span></div><div class="row"><span>月份 D</span><span><div class="series"><i style="width:48%"></i><i style="width:57%"></i></div></span></div></div></section></section><section><section class="panel"><h2>探索</h2><div class="row"><span>分组</span><span>›</span></div><div class="row"><span>过滤</span><span>›</span></div><div class="row"><span>比较</span><span>›</span></div><div class="row"><span>图表类型</span><span>›</span></div></section></section></div><div class="row"><span>日 · 周 · 月</span><span>时间范围</span></div></section></div></main><footer><a href="analysis.md">页面分析</a> · <a href="https://design.aroyna.com/resources/e7194f04-66ce-4cf3-8b6a-06644d0b1106.webp">原图</a></footer></body></html>

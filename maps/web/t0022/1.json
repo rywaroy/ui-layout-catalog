@@ -1,0 +1,1 @@
+{"purposes":[{"name":"Overview","count":1,"variants":[{"name":"KeyMetrics","project":"Square","title":"Risk Manager","task":"从风险首页查看监控日期、告警和争议概况","regions":"主2栏｜主 标题；主.1 导航栏；主.2 筛选工具→图表","analysis":"layouts/web/Risk/Overview/KeyMetrics/square-798-web/analysis.md","html":"layouts/web/Risk/Overview/KeyMetrics/square-798-web/layout.html"}]}]}

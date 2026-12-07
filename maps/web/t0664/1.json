@@ -1,0 +1,1 @@
+{"purposes":[{"name":"认证入口","count":1,"variants":[{"name":"邮件与外部登录按钮","project":"Circle","title":"Sign in to your Circle account","task":"选择已有账户的验证方式","regions":"单栏｜主 操作","analysis":"layouts/web/登录/认证入口/邮件与外部登录按钮/circle-539-web/analysis.md","html":"layouts/web/登录/认证入口/邮件与外部登录按钮/circle-539-web/layout.html"}]}]}

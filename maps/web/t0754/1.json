@@ -1,0 +1,1 @@
+{"purposes":[{"name":"会计科目","count":1,"variants":[{"name":"分组目录与说明","project":"Wave","title":"Chart of Accounts","task":"按类别查看科目及其用途","regions":"主2栏｜主 标题；主.1 列表；主.2 前置导航→表格","analysis":"layouts/web/账务页/会计科目/分组目录与说明/wave-295-web/analysis.md","html":"layouts/web/账务页/会计科目/分组目录与说明/wave-295-web/layout.html"}]}]}

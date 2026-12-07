@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>隐藏公司名单与录入 · Web 布局</title><style>*{box-sizing:border-box}body{margin:0;background:#f5f5f5;color:#1f1f1f;font:15px/24px system-ui,sans-serif}main,footer{width:min(100%,480px);margin:auto;padding:16px}main{min-height:78svh;display:flex;flex-direction:column;gap:16px}h1{font-size:24px;line-height:32px;margin:0}h2{font-size:18px;line-height:26px;margin:0}h3{font-size:16px;margin:0}p{margin:0}a,button{color:#0958d9}button,input,select{font:inherit;min-height:44px;border:1px solid #898989;background:white;border-radius:8px;padding:6px 12px;min-width:0}button.primary{background:#0958d9;color:white;border-color:#0958d9}.center{text-align:center}.bar,.row{display:flex;align-items:center;justify-content:space-between;gap:12px}.row{background:white;padding:10px 12px;border-bottom:1px solid #ececec}.panel{padding:16px;background:white;border:1px solid #ececec;border-radius:12px;display:grid;gap:8px}.fields{display:grid;gap:12px}.fields label{display:grid;gap:4px}.bottom{margin-top:auto;display:grid;gap:8px}.media{background:#e0e9f7;border-radius:12px;aspect-ratio:16/9}.device{aspect-ratio:9/16;width:min(68%,232px);margin:auto}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.hint,small{color:#595959}.rail{display:flex;justify-content:space-around;gap:8px;padding:12px;border-block:1px solid #ececec;background:white}.chip{border-radius:20px;background:white;padding:4px 10px}.hero{margin:-16px -16px 0;padding:24px 16px;background:#e0e9f7;display:grid;gap:16px}.hero input{width:100%}footer{font-size:12px}
+main,footer{width:min(100%,1280px)}
+.layout{display:grid;align-items:start;gap:16px}
+.sidebar,.guide{grid-template-columns:220px minmax(0,1fr)}
+.sidebar>section:nth-child(n+3){grid-column:2}
+.guide>section:first-child{grid-column:1/-1}
+.centered{width:min(100%,560px);margin:24px auto}
+.halves{grid-template-columns:repeat(2,minmax(0,1fr))}
+.email{grid-template-columns:minmax(0,1fr) 290px}
+.reference{grid-template-columns:190px minmax(0,1fr) minmax(0,1fr)}
+.reference>section:last-child{background:#262934;color:#fff}
+.reference>section:last-child .rail{background:#35394a}
+textarea{min-height:120px;width:100%;font:inherit}
+table{border-collapse:collapse;width:100%;background:white}
+td,th{padding:8px;border-bottom:1px solid #ddd;text-align:left}
+pre{white-space:pre-wrap;background:#eef2ff;color:#26356a;padding:12px}
+.donut{width:min(70%,190px);aspect-ratio:1;margin:12px auto;border-radius:50%;background:radial-gradient(circle,#fff 47%,transparent 48%),conic-gradient(#4f82d0 48%,#8b79cb 48% 70%,#dd9277 70% 85%,#71b5b1 85%)}
+@media(max-width:760px){.sidebar,.guide,.halves,.email,.reference{grid-template-columns:1fr}.sidebar>section:nth-child(n+3){grid-column:auto}}
+</style></head><body><main><h1>隐藏公司名单与录入</h1><div class="layout sidebar"><section class="panel"><h2>左侧报告导航</h2><div class="row"><span>已识别公司</span><span>›</span></div><div class="row"><span>流量质量</span><span>›</span></div><div class="row"><span>潜在客户</span><span>›</span></div><div class="row"><span>用例</span><span>›</span></div><div class="row"><span>隐藏名单</span><span>›</span></div><section class="panel"><h2>上月摘要</h2><div class="row"><span>示例访问次数</span><span>›</span></div><div class="row"><span>示例公司数</span><span>›</span></div><div class="row"><span>示例转化数</span><span>›</span></div></section></section><section class="panel"><h2>名单区</h2><div class="fields"><label>公司域名<input type="text"></label></div><div class="row"><span>示例公司</span><span>›</span></div></section></div></main><footer><a href="analysis.md">页面分析</a> · <a href="https://design.aroyna.com/resources/10a6eaa3-7659-4e2c-8d53-2361e1d51e64.webp">原图</a></footer></body></html>

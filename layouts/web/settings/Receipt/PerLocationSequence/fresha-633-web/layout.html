@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Receipt sequencing · Web 布局</title><style>*{box-sizing:border-box}body{margin:0;background:#f5f5f5;color:#1f1f1f;font:15px/24px system-ui,sans-serif}main,footer{width:min(100%,480px);margin:auto;padding:16px}main{min-height:78svh;display:flex;flex-direction:column;gap:16px}h1{font-size:24px;line-height:32px;margin:0}h2{font-size:18px;line-height:26px;margin:0}h3{font-size:16px;margin:0}p{margin:0}a,button{color:#0958d9}button,input,select{font:inherit;min-height:44px;border:1px solid #898989;background:white;border-radius:8px;padding:6px 12px;min-width:0}button.primary{background:#0958d9;color:white;border-color:#0958d9}.center{text-align:center}.bar,.row{display:flex;align-items:center;justify-content:space-between;gap:12px}.row{background:white;padding:10px 12px;border-bottom:1px solid #ececec}.panel{padding:16px;background:white;border:1px solid #ececec;border-radius:12px;display:grid;gap:8px}.fields{display:grid;gap:12px}.fields label{display:grid;gap:4px}.bottom{margin-top:auto;display:grid;gap:8px}.media{background:#e0e9f7;border-radius:12px;aspect-ratio:16/9}.device{aspect-ratio:9/16;width:min(68%,232px);margin:auto}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.hint,small{color:#595959}.rail{display:flex;justify-content:space-around;gap:8px;padding:12px;border-block:1px solid #ececec;background:white}.chip{border-radius:20px;background:white;padding:4px 10px}.hero{margin:-16px -16px 0;padding:24px 16px;background:#e0e9f7;display:grid;gap:16px}.hero input{width:100%}footer{font-size:12px}
+:root{--ink:#243832;--brand:#246654;--line:#d4e1da;--paper:#fff;--muted:#edf4ee}
+body{background:#e8f0eb;color:var(--ink);font:15px/1.45 system-ui,sans-serif}
+main,footer{width:min(100%,1270px)}
+main{min-height:0;display:block}a{color:var(--brand)}
+.screen{background:#f8fbf8;min-height:650px;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+header{padding:22px 28px;border-bottom:1px solid var(--line);background:white}
+header h1{font-family:Georgia,serif;font-size:29px}
+.content{padding:18px 24px;display:grid;gap:12px}
+.narrow .content{max-width:670px;margin:auto}
+.band{display:grid;gap:12px;align-items:start}
+.band.two{grid-template-columns:minmax(0,3fr) minmax(0,2fr)}
+.band.three{grid-template-columns:minmax(0,3fr) minmax(120px,1.3fr) minmax(0,2fr)}
+.band.navband{grid-template-columns:minmax(155px,1fr) minmax(0,3fr)}
+.band.equal{grid-template-columns:repeat(2,minmax(0,1fr))}
+.band.mapband{grid-template-columns:minmax(190px,1fr) minmax(0,2fr)}
+.band.authband{grid-template-columns:repeat(2,minmax(0,1fr))}
+.column{display:grid;gap:10px;min-width:0}
+.panel{padding:13px;gap:8px;min-width:0;border-color:var(--line);border-radius:9px}
+.panel + .panel{margin:0}
+.panel ul{list-style:none;padding:0;margin:0}
+.panel li{padding:8px;border-bottom:1px solid var(--line)}
+.panel li:last-child{border-bottom:0}
+.进度 ul{display:flex;gap:18px;color:var(--brand);border-top:3px solid var(--brand)}
+.导航 li:first-child{background:var(--muted);border-radius:5px;font-weight:650}
+.动作,.筛选{display:flex;flex-wrap:wrap;gap:7px}
+.动作 button,.筛选 button{min-height:34px;border:1px solid var(--line);border-radius:6px;color:var(--ink)}
+.动作 button:last-child{background:var(--brand);color:white;border-color:var(--brand)}
+.字段 label,.上传 label{display:grid;gap:4px}
+.字段 input,.上传 input{width:100%;border-color:var(--line);min-height:36px}
+.choice{display:flex;align-items:center;gap:9px;padding:8px;border:1px solid var(--line);border-radius:6px}
+.choice input{min-height:0;accent-color:var(--brand)}
+.结果{text-align:center;justify-items:center;padding:36px 12px}.结果 span{color:var(--brand);font-size:25px}
+.宫格,.指标{grid-template-columns:repeat(auto-fit,minmax(100px,1fr))}
+.宫格 article,.指标 article{border:1px solid var(--line);padding:13px;border-radius:7px;background:var(--muted)}
+.表格{display:block;overflow:auto}table{width:100%;border-collapse:collapse;white-space:nowrap;font-size:13px}
+caption{text-align:left;font-weight:700;margin-bottom:8px}th,td{text-align:left;padding:9px;border-bottom:1px solid var(--line)}
+th{background:var(--muted)}.blank{display:block;width:55%;height:5px;border-radius:8px;background:#d9e8df}
+.日历{display:block;overflow:auto}
+.calendar{display:grid;grid-template-columns:46px minmax(240px,1fr);font-size:11px}
+.cal-track{display:grid;grid-template-columns:repeat(var(--cols),minmax(0,1fr))}
+.cal-track b{min-height:27px;text-align:center;background:var(--muted);padding:5px}
+.cal-labels{display:grid;align-self:end;text-align:center}.cal-labels span,.gridlines>div{height:37px;padding:4px;border:1px solid var(--line)}
+.gridlines i{display:block;height:24px;background:#a8d1bd;border-radius:4px}
+.gridlines div:nth-child(4n) i{background:#efc99f}
+.折线 svg,.柱图 svg{width:100%;height:158px;fill:#4c8d73}
+.折线 path,.柱图 path{fill:none;stroke:var(--line)}
+.折线 polyline{fill:none;stroke:#26755c;stroke-width:2}
+.拼图{grid-template-columns:2fr 1fr;grid-auto-rows:100px}
+.拼图 figure,.visual{margin:0;background:linear-gradient(140deg,#d8e6d1,#9dbda8,#79a392);color:#183e31;padding:12px;border-radius:7px;display:grid;align-items:end;font-weight:650}
+.拼图 figure:first-child{grid-row:span 2}
+.visual{min-height:150px}.authband .媒体 .visual{min-height:440px}
+.首页 .主视觉 .visual{min-height:240px;font-family:Georgia,serif;font-size:36px}
+.drop{min-height:105px;border:1px dashed #80a695;padding:12px}
+.map{min-height:310px;position:relative;border-radius:7px;background:linear-gradient(54deg,transparent 53%,#9ac8cc 54% 63%,transparent 64%),repeating-linear-gradient(122deg,#dce9d9 0 18px,white 19px 20px)}
+.map i{position:absolute;width:10px;height:10px;background:var(--brand);border-radius:50%;top:35%;left:29%;outline:2px solid white}
+.map i:nth-child(2){top:53%;left:56%}.map i:nth-child(3){top:68%;left:38%}
+.map strong{position:absolute;bottom:8px;left:8px;background:white;padding:4px}
+.手机{display:flex;justify-content:center}.手机 .device{height:270px;width:142px;background:#cfe4d6;border:6px solid var(--ink);border-radius:19px;padding:12px;align-content:center}
+@media(max-width:720px){main,footer{padding:8px}.band.two,.band.three,.band.navband,.band.equal,.band.mapband,.band.authband{grid-template-columns:1fr}.content{padding:10px}.authband .媒体 .visual{min-height:160px}}
+</style></head><body><main><div class="screen "><header><h1>Receipt sequencing</h1></header><div class="content"><section class="panel 字段" aria-label="字段"><label>Search locations<input></label></section><section class="panel 表格" aria-label="表格"><table><caption>Receipt sequence</caption><thead><tr><th scope="col">Location</th><th scope="col">Receipt no. prefix</th><th scope="col">Next receipt number</th></tr></thead><tbody><tr><td><span class="blank"></span></td><td><span class="blank"></span></td><td><span class="blank"></span></td></tr><tr><td><span class="blank"></span></td><td><span class="blank"></span></td><td><span class="blank"></span></td></tr><tr><td><span class="blank"></span></td><td><span class="blank"></span></td><td><span class="blank"></span></td></tr><tr><td><span class="blank"></span></td><td><span class="blank"></span></td><td><span class="blank"></span></td></tr></tbody></table></section><section class="panel 动作" aria-label="动作"><button type="button">Save</button></section></div></div></main><footer><a href="analysis.md">页面分析</a> · <a href="https://design.aroyna.com/resources/53d7f6ce-51e6-4e8e-8280-263397178d66.webp">原图</a></footer></body></html>

@@ -1,0 +1,1 @@
+{"purposes":[{"name":"watchlist-editor","count":1,"variants":[{"name":"group-and-delete-rows","project":"Toss","title":"关注清单管理：分组和逐项删除","task":"增减关注标的及分组","regions":"单栏｜主 列表→内嵌导航→列表→网格→列表","analysis":"layouts/h5/market/watchlist-editor/group-and-delete-rows/toss-80-ios/analysis.md","html":"layouts/h5/market/watchlist-editor/group-and-delete-rows/toss-80-ios/layout.html"}]}]}

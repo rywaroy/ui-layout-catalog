@@ -1,0 +1,1 @@
+{"purposes":[{"name":"网络资源访问","count":1,"variants":[{"name":"节点画布和焦点详情","project":"Twingate","title":"Access Graph","task":"沿用户、分组与资源关系查看可见的访问路径","regions":"单栏｜主 网格","analysis":"layouts/web/图谱/网络资源访问/节点画布和焦点详情/twingate-3-web/analysis.md","html":"layouts/web/图谱/网络资源访问/节点画布和焦点详情/twingate-3-web/layout.html"}]}]}

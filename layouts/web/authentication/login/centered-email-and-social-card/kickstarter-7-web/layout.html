@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>登录卡：邮箱、密码和第三方认证 · Web 布局</title><style>*{box-sizing:border-box}body{margin:0;background:#f5f5f5;color:#1f1f1f;font:15px/24px system-ui,sans-serif}main,footer{width:min(100%,480px);margin:auto;padding:16px}main{min-height:78svh;display:flex;flex-direction:column;gap:16px}h1{font-size:24px;line-height:32px;margin:0}h2{font-size:18px;line-height:26px;margin:0}h3{font-size:16px;margin:0}p{margin:0}a,button{color:#0958d9}button,input,select{font:inherit;min-height:44px;border:1px solid #898989;background:white;border-radius:8px;padding:6px 12px;min-width:0}button.primary{background:#0958d9;color:white;border-color:#0958d9}.center{text-align:center}.bar,.row{display:flex;align-items:center;justify-content:space-between;gap:12px}.row{background:white;padding:10px 12px;border-bottom:1px solid #ececec}.panel{padding:16px;background:white;border:1px solid #ececec;border-radius:12px;display:grid;gap:8px}.fields{display:grid;gap:12px}.fields label{display:grid;gap:4px}.bottom{margin-top:auto;display:grid;gap:8px}.media{background:#e0e9f7;border-radius:12px;aspect-ratio:16/9}.device{aspect-ratio:9/16;width:min(68%,232px);margin:auto}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.hint,small{color:#595959}.rail{display:flex;justify-content:space-around;gap:8px;padding:12px;border-block:1px solid #ececec;background:white}.chip{border-radius:20px;background:white;padding:4px 10px}.hero{margin:-16px -16px 0;padding:24px 16px;background:#e0e9f7;display:grid;gap:16px}.hero input{width:100%}footer{font-size:12px}
+main,footer{width:min(100%,1240px)}
+body{background:#f7f8f6;color:#1f2824}
+button.primary{background:#1d7352;border-color:#1d7352}
+.split,.feature,.settings,.deck{display:grid;gap:16px;align-items:start}
+.split{grid-template-columns:repeat(2,minmax(0,1fr))}
+.feature{grid-template-columns:3fr 2fr}
+.settings{grid-template-columns:180px minmax(0,1fr)}
+.split>section,.feature>section,.settings>section{display:grid;gap:12px;min-width:0}
+.deck{grid-template-columns:repeat(3,minmax(0,1fr))}
+.narrow,.wide{width:min(100%,400px);margin:24px auto;display:grid;gap:14px}
+.wide{width:min(100%,760px)}
+.footer{margin-top:24px;border-top:1px solid #ddd}
+.rail{flex-wrap:wrap}
+.stage,.help-hero{display:grid;justify-items:center;gap:12px;padding:30px;background:#222a26;color:white}
+.stage .media{width:min(100%,800px)}
+.help-hero{background:#20206c}
+.help-hero input{width:min(100%,480px)}
+textarea{width:100%;min-height:92px;font:inherit}
+table{width:100%;border-collapse:collapse;background:white}
+td,th{padding:8px;text-align:left;border-bottom:1px solid #ddd}
+input[type=checkbox]{min-height:20px}
+@media(max-width:800px){.split,.feature,.settings{grid-template-columns:1fr}.deck{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style></head><body><main><div class="row"><span><nav class="rail" aria-label="主导航"><span>发现</span><span>发起项目</span></nav></span><span>Kickstarter <nav class="rail" aria-label="主导航"><span>搜索</span><span>登录</span></nav></span></div><section class="narrow"><h1>登录</h1><div class="fields"><label>邮箱<input type="text"></label></div><div class="fields"><label>密码<input type="password"></label></div><div class="row"><span>忘记密码</span><span>记住登录</span></div><button class="primary">登录</button><div class="row"><span>使用 Apple 继续</span><span>›</span></div><div class="row"><span>使用 Facebook 继续</span><span>›</span></div><div class="row"><span>注册</span><span></span></div></section><div class="footer"><nav class="rail" aria-label="主导航"><span>艺术</span><span>漫画与插画</span><span>设计与科技</span><span>电影</span><span>美食与手工</span><span>游戏</span><span>音乐</span><span>出版</span></nav><nav class="rail" aria-label="主导航"><span>关于</span><span>支持</span><span>创作者资源</span><span>语言</span><span>货币</span></nav></div></main><footer><a href="analysis.md">页面分析</a> · <a href="https://design.aroyna.com/resources/2d290c2f-ea5f-4869-86c3-4b4b951f0432.webp">原图</a></footer></body></html>

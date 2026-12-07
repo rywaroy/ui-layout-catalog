@@ -1,0 +1,23 @@
+# Edit profile
+
+Pinterest Web，web，截图 194。Web 参考，覆盖截图可见区域。[原图](https://design.aroyna.com/resources/f6c71d6e-2aef-4a64-a02f-45dbdcbfa270.webp)
+
+## 用途与归类
+
+编辑公开头像及个人资料。account。
+
+## 布局顺序
+
+导航 → 标题 → 配置
+
+| 区块及位置 | 可见文案或字段 | 操作或状态 | 区块关系 |
+| --- | --- | --- | --- |
+| 配置 | Settings navigation / Edit profile / Photo / First name / Last name / About / Website / Username | 截图可见区块 | 页面将表单与辅助导航或预览分列 |
+
+## 可复用细节
+
+页面将表单与辅助导航或预览分列。
+
+## 待验证
+
+图片、账号、广告指标和业务资料采用占位。推荐、编辑、投放、发布和账户操作待验证。

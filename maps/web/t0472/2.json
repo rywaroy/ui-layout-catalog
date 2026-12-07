@@ -1,0 +1,1 @@
+{"purposes":[{"name":"首次私信","count":1,"variants":[{"name":"空白记录、编辑栏和资料侧栏","project":"Discord","title":"Jane Doe Direct Message","task":"查看对方资料并开始私信","regions":"主2栏+主.22栏｜主 图文→尾部导航；主.1 导航栏；主.2.1 图文；主.2 图文→表单；主.2.2 图文","analysis":"layouts/web/会话页/首次私信/空白记录、编辑栏和资料侧栏/discord-40-web/analysis.md","html":"layouts/web/会话页/首次私信/空白记录、编辑栏和资料侧栏/discord-40-web/layout.html"}]}]}

@@ -1,0 +1,1 @@
+{"purposes":[{"name":"餐厅到店验证","count":1,"variants":[{"name":"附近地点与底部扫描","project":"Blackbird","title":"Check in","task":"从附近餐厅选择地点或启动感应扫描","regions":"单栏｜主 图文→底操作","analysis":"layouts/h5/签到/餐厅到店验证/附近地点与底部扫描/blackbird-89-ios/analysis.md","html":"layouts/h5/签到/餐厅到店验证/附近地点与底部扫描/blackbird-89-ios/layout.html"}]}]}

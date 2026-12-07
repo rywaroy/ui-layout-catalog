@@ -1,0 +1,1 @@
+{"purposes":[{"name":"发票收据明细","count":1,"variants":[{"name":"内部居中纸面","project":"Wave","title":"Invoice Summary Document","task":"查阅项目及金额汇总","regions":"主2栏｜主 标题；主.1 列表；主.2 表格","analysis":"layouts/web/文档区/发票收据明细/内部居中纸面/wave-122-web/analysis.md","html":"layouts/web/文档区/发票收据明细/内部居中纸面/wave-122-web/layout.html"}]}]}

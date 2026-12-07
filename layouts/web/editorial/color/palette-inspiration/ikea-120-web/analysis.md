@@ -1,0 +1,24 @@
+# Shop by color schemes
+
+IKEA，web，截图 120。Web 参考，覆盖截图可见区域。[原图](https://design.aroyna.com/resources/82956dea-f8e8-47bf-a463-3a3a11724761.webp)
+
+## 用途与归类
+
+浏览家居配色和搭配示意。内容 / 色彩 / 多图灵感入口。
+
+## 布局顺序
+
+说明 → 拼贴
+
+| 区块及位置 | 可见文案或字段 | 操作或状态 | 区块关系 |
+| --- | --- | --- | --- |
+| 说明 | Shop by color schemes | 截图可见 | 按所在栏区块顺序排列 |
+| 拼贴 | Gold-toned accessories / Green glass / Color pairings | 截图可见 | 大图和小图按边缘对齐 |
+
+## 可复用细节
+
+标题下的主体区域按任务顺序纵向组织。
+
+## 待验证
+
+导航、付款、缩放与固定栏行为待验证。示例省略账户、地址、订单及支付资料。

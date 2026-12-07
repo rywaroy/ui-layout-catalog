@@ -1,0 +1,1 @@
+{"purposes":[{"name":"首页聚合","count":1,"variants":[{"name":"双图与标题栏","project":"WSJ","title":"Top Stories","task":"通过并列报道与新闻速览查看当天更新","regions":"主3栏｜主 标题→尾部导航；主.1 网格；主.2 列表；主.3 列表","analysis":"layouts/web/新闻/首页聚合/双图与标题栏/wsj-26-web/analysis.md","html":"layouts/web/新闻/首页聚合/双图与标题栏/wsj-26-web/layout.html"}]}]}

@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Personal Information · Web 布局</title><style>*{box-sizing:border-box}body{margin:0;background:#f5f5f5;color:#1f1f1f;font:15px/24px system-ui,sans-serif}main,footer{width:min(100%,480px);margin:auto;padding:16px}main{min-height:78svh;display:flex;flex-direction:column;gap:16px}h1{font-size:24px;line-height:32px;margin:0}h2{font-size:18px;line-height:26px;margin:0}h3{font-size:16px;margin:0}p{margin:0}a,button{color:#0958d9}button,input,select{font:inherit;min-height:44px;border:1px solid #898989;background:white;border-radius:8px;padding:6px 12px;min-width:0}button.primary{background:#0958d9;color:white;border-color:#0958d9}.center{text-align:center}.bar,.row{display:flex;align-items:center;justify-content:space-between;gap:12px}.row{background:white;padding:10px 12px;border-bottom:1px solid #ececec}.panel{padding:16px;background:white;border:1px solid #ececec;border-radius:12px;display:grid;gap:8px}.fields{display:grid;gap:12px}.fields label{display:grid;gap:4px}.bottom{margin-top:auto;display:grid;gap:8px}.media{background:#e0e9f7;border-radius:12px;aspect-ratio:16/9}.device{aspect-ratio:9/16;width:min(68%,232px);margin:auto}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.hint,small{color:#595959}.rail{display:flex;justify-content:space-around;gap:8px;padding:12px;border-block:1px solid #ececec;background:white}.chip{border-radius:20px;background:white;padding:4px 10px}.hero{margin:-16px -16px 0;padding:24px 16px;background:#e0e9f7;display:grid;gap:16px}.hero input{width:100%}footer{font-size:12px}
+:root{--ink:#37252e;--brand:#794359;--line:#e2d4d9;--paper:#fffdfa;--muted:#f4eaed}
+body{background:#efe7e7;color:var(--ink);font:15px/1.45 system-ui,sans-serif}
+main,footer{width:min(100%,1260px)}
+main{min-height:0;display:block}a{color:var(--brand)}
+.screen{background:#faf5f3;min-height:620px;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+header{padding:18px 27px;background:#3a2934;color:white}
+header h1{font-family:Georgia,serif;font-size:27px}
+.content{padding:18px 22px;display:grid;gap:12px}
+.band{display:grid;gap:12px;align-items:stretch}
+.band.two{grid-template-columns:minmax(180px,1fr) minmax(0,3fr)}
+.Meeting .band.two,.Landing .band.two{grid-template-columns:minmax(0,3fr) minmax(195px,1fr)}
+.band.three{grid-template-columns:minmax(155px,1fr) minmax(0,2.5fr) minmax(160px,1.15fr)}
+.column{display:flex;flex-direction:column;gap:10px;min-width:0}
+.Home .column,.Chat .column{min-height:475px}
+.panel{background:var(--paper);padding:14px;gap:8px;min-width:0;border-color:var(--line);border-radius:9px}
+.panel + .panel{margin:0}
+.panel ul{list-style:none;padding:0;margin:0}
+.panel li{padding:9px;border-bottom:1px solid var(--line)}
+.panel li:last-child{border-bottom:0}
+.导航,.动作,.筛选{display:flex;flex-wrap:wrap;gap:7px}
+.screen button{min-height:34px;border:1px solid var(--line);border-radius:6px;color:var(--ink);background:white}
+.动作 button:last-child,.导航 button:first-child{background:var(--brand);color:white;border-color:var(--brand)}
+.字段 label,.密码 label{display:grid;gap:4px}
+.字段 input,.密码 input{width:100%;border-color:var(--line);min-height:36px}
+.多选 label{display:flex;gap:8px;padding:5px}.多选 input{min-height:0;accent-color:var(--brand)}
+.结果{text-align:center;justify-items:center;padding:34px 14px}.结果 strong{font-family:Georgia,serif;font-size:23px}
+.panel p{margin:0}
+.宫格,.画面,.拼图{grid-template-columns:repeat(auto-fit,minmax(95px,1fr))}
+.宫格 article,.画面 article,.拼图 article{border:1px solid var(--line);min-width:0;padding:13px;border-radius:7px;background:var(--muted)}
+.宫格 article{min-height:95px;display:grid;align-content:end}
+.画面 article,.拼图 article{display:grid;align-content:end;min-height:165px;background:linear-gradient(145deg,#5c4c64,#af7e82);color:white;font-weight:650}
+.画面 article:nth-child(2),.拼图 article:nth-child(2){background:linear-gradient(140deg,#38625d,#788b7c)}
+.拼图{grid-template-columns:2fr 1fr;grid-auto-rows:190px}.拼图 article:first-child{grid-row:span 2}
+.Meeting .画面 article,.Media .画面 article{min-height:360px}
+.Media .画面 article{background:#242027}
+.消息{display:flex;flex-direction:column;justify-content:end;flex:1;min-height:178px}
+.消息 article{align-self:flex-start;background:#f1ece8;border-radius:8px;padding:8px 12px;max-width:95%}
+.消息 article:nth-child(even){align-self:flex-end;background:#eedde5}
+.Auth,.Setup,.Join{background:radial-gradient(ellipse at 15% 80%,#dfb9a9,transparent 42%),radial-gradient(ellipse at 85% 25%,#d6bacb,transparent 47%),#faf5f3}
+.Auth .content,.Setup .content,.Join .content,.Confirmation .content{width:min(100%,520px);margin:34px auto}
+.Auth .panel,.Setup .panel,.Join .panel{box-shadow:0 3px 12px #5f425214}
+.Join .画面 article{min-height:200px}
+.code{display:grid;place-items:center;min-height:130px;border:1px dashed var(--brand);background:var(--muted)}
+@media(max-width:720px){main,footer{padding:8px}.band.two,.band.three,.Meeting .band.two,.Landing .band.two{grid-template-columns:1fr}.content{padding:10px}.Home .column,.Chat .column{min-height:0}.Meeting .画面 article,.Media .画面 article{min-height:180px}.拼图{grid-auto-rows:125px}.拼图 article{min-height:0}}
+
+:root{--ink:#17334f;--brand:#005cc9;--paper:#fff;--muted:#eef5fd;--line:#d9e6f6}
+body{background:#eaf1f8}.screen{background:#f8fbff}.screen>header{background:#0053bd;color:#fff}.screen.认证页>header{background:#fff;color:var(--ink);text-align:center}.screen:is(.认证页,.表单页,.预约页,.审核页,.确认页,.screen-194,.screen-197) .content{max-width:760px;margin:auto}.screen-282 .content{max-width:1040px}
+.screen .band.two{grid-template-columns:minmax(175px,1fr) minmax(0,3fr)}.screen .band.three{grid-template-columns:minmax(145px,1fr) minmax(0,2.4fr) minmax(185px,1.2fr)}.screen:is(.screen-3,.screen-103,.screen-289) .band.three{grid-template-columns:minmax(0,1.42fr) minmax(0,1fr) minmax(185px,.83fr)}
+.screen :is(.结账页,.购物车) .band.two,.screen:is(.结账页,.购物车,.screen-99,.screen-254) .band.two{grid-template-columns:minmax(0,2.5fr) minmax(195px,1fr)}.screen:is(.screen-24,.screen-72,.screen-105,.screen-287) .band.two{grid-template-columns:repeat(2,minmax(0,1fr))}
+.screen .panel{min-width:0}.screen .动作 button:first-child,.search button{background:#005cc9;color:#fff;border-color:#005cc9;border-radius:24px}.search{display:flex;gap:8px}.search input{flex:1;border-color:var(--line);padding-inline:12px}
+.screen .hero{min-height:220px;background:linear-gradient(142deg,#d7ecff,#80b5e5);color:#17334f}.screen .map{display:grid;place-items:center;min-height:330px;background:repeating-linear-gradient(30deg,transparent 0 48px,#fff 49px 56px),repeating-linear-gradient(118deg,#e0eee4 0 53px,#fff 54px 60px)}.screen .map figcaption{background:#0053bd;color:#fff;border-radius:24px;padding:8px 12px}
+.拼贴{grid-template-columns:repeat(4,minmax(0,1fr));grid-template-rows:repeat(2,minmax(125px,auto))}.拼贴 figure,.图集 figure{display:grid;align-items:end;margin:0;border-radius:8px;background:linear-gradient(141deg,#d5eaff,#7eafd6 65%,#3475ae);padding:12px}.拼贴 figure:nth-child(even),.图集 figure:nth-child(even){background:linear-gradient(145deg,#fcf0c2,#e4c76f 75%,#997838)}.拼贴 figure:first-child{grid-area:span 2/span 2}.拼贴 figcaption,.图集 figcaption{width:fit-content;background:#fff;border-radius:6px;padding:5px 8px}.图集{grid-template-columns:repeat(auto-fit,minmax(100px,1fr))}.图集 figure{min-height:104px}.screen:is(.screen-3,.screen-103,.screen-289) .图集 figure:first-child{grid-column:1/-1;min-height:235px}
+.货架,.类别,.链接阵列,.支付卡{grid-template-columns:repeat(auto-fit,minmax(min(100%,120px),1fr))}.货架 article,.订单卡 article,.商品行 article,.支付卡 article{border:1px solid var(--line);border-radius:7px;background:#fff;display:grid;gap:8px;padding:8px}.货架 i,.订单卡 i,.商品行 i{display:block;background:linear-gradient(140deg,#e6f1ff,#9dbede);border-radius:5px;aspect-ratio:4/3}.货架 article:nth-child(even) i{background:linear-gradient(140deg,#fff4ce,#e4cca9)}.商品行 article,.订单卡 article{display:grid;grid-template-columns:64px minmax(0,1fr);align-items:center}.订单卡 article{padding:12px}.类别 i,.空态 i{display:grid;place-content:center;border-radius:50%;background:#e9f3ff;color:var(--brand);font-style:normal;margin:0 auto 4px;width:38px;aspect-ratio:1}.类别 button,.链接阵列 button{background:var(--muted)}.空态{justify-items:center;padding:40px 12px}.空态 i{width:76px;font-size:26px}.支付卡 article{min-height:110px;background:#142f65;color:#fff}
+.摘要 dl{margin:0}.摘要 dl div{display:flex;justify-content:space-between;border-bottom:1px solid var(--line);padding:8px 0}.摘要 dd{margin:0}.比较 table{width:100%;border-collapse:collapse}.比较 :is(th,td){text-align:left;border-bottom:1px solid var(--line);padding:8px}.比较 th,.权益 details{background:var(--muted)}.权益 details{padding:8px 10px;border-radius:6px}.日期轨,.日程{grid-template-columns:repeat(7,minmax(0,1fr))}.日程>div{display:grid;gap:6px;text-align:center}.日期轨 button,.日程 button{padding:4px}.rating{display:grid;grid-template-columns:90px 1fr;gap:10px;align-items:center}.rating meter{width:100%;accent-color:#8b6500}.提示 aside{padding:10px;background:#fff1c6;border-radius:6px}.进度 .steps,.进度 ol{display:flex;gap:18px;flex-wrap:wrap}
+@media(max-width:760px){.screen .band.two,.screen .band.three,.screen:is(.screen-3,.screen-103,.screen-289,.结账页,.购物车,.screen-99,.screen-254,.screen-24,.screen-72,.screen-105,.screen-287) .band{grid-template-columns:1fr}.拼贴{grid-template-columns:repeat(2,minmax(0,1fr))}.日期轨,.日程{grid-template-columns:repeat(4,minmax(0,1fr))}}
+</style></head><body><main><div class="screen 设置页 个人档案 编辑字段与侧面说明 screen-299"><header><h1>Personal Information</h1></header><div class="content"><div class="band three"><div class="column"><section class="panel 列表" aria-label="列表"><ul><li>Account</li><li>Personal information</li><li>Preferences</li></ul></section></div><div class="column"><section class="panel 字段" aria-label="字段"><label>First name<input type="text"></label><label>Last name<input type="text"></label><label>Email address<input type="text"></label><label>Phone number<input type="text"></label></section><section class="panel 动作" aria-label="动作"><button type="button">Save changes</button></section></div><div class="column"><section class="panel 提示" aria-label="提示"><aside>Account information and data controls</aside></section></div></div></div></div></main><footer><a href="analysis.md">页面分析</a> · <a href="https://design.aroyna.com/resources/7e4b59a5-120a-434d-921a-05ba0a6871cf.webp">原图</a></footer></body></html>

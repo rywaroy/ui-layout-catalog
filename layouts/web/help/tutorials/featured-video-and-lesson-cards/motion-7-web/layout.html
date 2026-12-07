@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>教程中心的主演示和课程卡 · Web 布局</title><style>*{box-sizing:border-box}body{margin:0;background:#f5f5f5;color:#1f1f1f;font:15px/24px system-ui,sans-serif}main,footer{width:min(100%,480px);margin:auto;padding:16px}main{min-height:78svh;display:flex;flex-direction:column;gap:16px}h1{font-size:24px;line-height:32px;margin:0}h2{font-size:18px;line-height:26px;margin:0}h3{font-size:16px;margin:0}p{margin:0}a,button{color:#0958d9}button,input,select{font:inherit;min-height:44px;border:1px solid #898989;background:white;border-radius:8px;padding:6px 12px;min-width:0}button.primary{background:#0958d9;color:white;border-color:#0958d9}.center{text-align:center}.bar,.row{display:flex;align-items:center;justify-content:space-between;gap:12px}.row{background:white;padding:10px 12px;border-bottom:1px solid #ececec}.panel{padding:16px;background:white;border:1px solid #ececec;border-radius:12px;display:grid;gap:8px}.fields{display:grid;gap:12px}.fields label{display:grid;gap:4px}.bottom{margin-top:auto;display:grid;gap:8px}.media{background:#e0e9f7;border-radius:12px;aspect-ratio:16/9}.device{aspect-ratio:9/16;width:min(68%,232px);margin:auto}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.hint,small{color:#595959}.rail{display:flex;justify-content:space-around;gap:8px;padding:12px;border-block:1px solid #ececec;background:white}.chip{border-radius:20px;background:white;padding:4px 10px}.hero{margin:-16px -16px 0;padding:24px 16px;background:#e0e9f7;display:grid;gap:16px}.hero input{width:100%}footer{font-size:12px}
+main,footer{width:min(100%,1320px)}
+h1{margin:8px 0}
+.intro{max-width:760px;width:100%;margin:24px auto;display:grid;gap:12px}
+.app,.split,.gantt,.week,.tutorial{display:grid;gap:16px;align-items:start}
+.app{grid-template-columns:195px minmax(0,1fr)}
+.split{grid-template-columns:3fr 2fr}
+.split>section,.split>aside,.app>section,.week>section{display:grid;gap:12px;min-width:0}
+.gantt{grid-template-columns:210px minmax(0,1fr)}
+.week,.tutorial{grid-template-columns:minmax(0,1fr) 260px}
+.tutorial{grid-template-columns:3fr 2fr}
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.tutorial .cards{grid-template-columns:repeat(2,minmax(0,1fr))}
+.calendar{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));min-height:260px;background:white;border:1px solid #ddd}
+.day{padding:8px;border-right:1px solid #ddd;background:repeating-linear-gradient(white 0 56px,#eee 56px 57px)}
+.day span{display:block;background:#dce7ff;border-radius:4px;margin-top:22px;padding:6px}
+.day:nth-child(2n) span{margin-top:50px;background:#dbf3e8}
+.track{min-height:230px;padding:24px;background:repeating-linear-gradient(90deg,#fff 0 86px,#eee 86px 87px)}
+.track span{display:block;width:55%;background:#d7e5ff;padding:6px;margin-bottom:10px}
+.track span+span{width:35%;margin-left:12%;background:#cdeedd}
+table{border-collapse:collapse;background:white;width:100%}
+th,td{border-bottom:1px solid #ddd;padding:8px;text-align:left}
+.promo,.related{background:#ebdef5;padding:28px;display:grid;gap:12px}
+.form-row{display:grid;grid-template-columns:1fr 1.4fr;align-items:center;gap:14px;border-bottom:1px solid #eee}
+textarea{min-height:120px;font:inherit;width:100%}
+.rail{flex-wrap:wrap}
+@media(max-width:900px){.app,.split,.week,.tutorial,.gantt{grid-template-columns:1fr}.cards{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style></head><body><main><div class="row"><span>Motion</span><span><nav class="rail" aria-label="主导航"><span>日历</span><span>项目</span><span>预订</span><span>教程</span><span>账号</span></nav></span></div><div class="app"><aside><div class="row"><span>教程目录</span><span>›</span></div></aside><section><h1>教程</h1><div class="tutorial"><section class="panel"><h2>从 Motion 开始</h2><div class="media" style="" role="img" aria-label="主教程视频"></div><p>示例入门视频说明</p></section><div class="cards"><section class="panel"><h2>任务与日程</h2><div class="media" style="" role="img" aria-label="任务与日程"></div><p>示例介绍和可复用内容区。</p></section><section class="panel"><h2>使用模板</h2><div class="media" style="" role="img" aria-label="使用模板"></div><p>示例介绍和可复用内容区。</p></section><section class="panel"><h2>团队规划</h2><div class="media" style="" role="img" aria-label="团队规划"></div><p>示例介绍和可复用内容区。</p></section><section class="panel"><h2>调整设置</h2><div class="media" style="" role="img" aria-label="调整设置"></div><p>示例介绍和可复用内容区。</p></section></div></div></section></div></main><footer><a href="analysis.md">页面分析</a> · <a href="https://design.aroyna.com/resources/9b8e9508-11b0-40f1-921c-333b8003123e.webp">原图</a></footer></body></html>

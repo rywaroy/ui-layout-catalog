@@ -1,0 +1,23 @@
+# My account
+
+Octopus Energy iOS，iOS App，截图 109。H5 参考，覆盖截图可见区域。[原图](https://design.aroyna.com/resources/e365924f-b8c0-43a6-bfe5-edb46e63927b.webp)
+
+## 用途与归类
+
+前往联系方式、密码或付款设置。settings。
+
+## 布局顺序
+
+标题 → 列表
+
+| 区块及位置 | 可见文案或字段 | 操作或状态 | 区块关系 |
+| --- | --- | --- | --- |
+| 列表 | My contact details / Change password / My payment settings | 截图可见内容 | 条目在同一列保持可扫读的边界 |
+
+## 可复用细节
+
+条目在同一列保持可扫读的边界。
+
+## 待验证
+
+HTML 使用通用配色、示意账单、用能数据及凭证占位。计费、预约、付款、设备接入与兑换行为待验证。

@@ -1,0 +1,1 @@
+{"purposes":[{"name":"住宿房源","count":1,"variants":[{"name":"桌面与移动预览","project":"Airbnb","title":"Listing Preview","task":"检查房客可见的房源预览","regions":"主2栏｜主 前置导航；主.1 标签切换→媒体；主.2 图文","analysis":"layouts/web/预览布局/住宿房源/桌面与移动预览/airbnb-288-web/analysis.md","html":"layouts/web/预览布局/住宿房源/桌面与移动预览/airbnb-288-web/layout.html"}]}]}

@@ -1,0 +1,1 @@
+{"purposes":[{"name":"任务查阅","count":1,"variants":[{"name":"任务列表和常驻详情","project":"Asana","title":"Task list and task details","task":"在保持任务列表上下文时查看和编辑选中任务","regions":"主2栏+主.22栏｜主.1 导航栏；主.2 标签切换；主.2.1 表格；主.2.2 表单","analysis":"layouts/web/分栏布局/任务查阅/任务列表和常驻详情/asana-104-web/analysis.md","html":"layouts/web/分栏布局/任务查阅/任务列表和常驻详情/asana-104-web/layout.html"}]}]}

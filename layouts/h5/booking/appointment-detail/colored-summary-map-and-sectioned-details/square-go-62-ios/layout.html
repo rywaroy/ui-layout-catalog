@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>预约详情：状态、快捷操作、地图和日期 · H5 布局</title><style>*{box-sizing:border-box}body{margin:0;background:#f5f5f5;color:#1f1f1f;font:15px/24px system-ui,sans-serif}main,footer{width:min(100%,480px);margin:auto;padding:16px}main{min-height:78svh;display:flex;flex-direction:column;gap:16px}h1{font-size:24px;line-height:32px;margin:0}h2{font-size:18px;line-height:26px;margin:0}h3{font-size:16px;margin:0}p{margin:0}a,button{color:#0958d9}button,input,select{font:inherit;min-height:44px;border:1px solid #898989;background:white;border-radius:8px;padding:6px 12px;min-width:0}button.primary{background:#0958d9;color:white;border-color:#0958d9}.center{text-align:center}.bar,.row{display:flex;align-items:center;justify-content:space-between;gap:12px}.row{background:white;padding:10px 12px;border-bottom:1px solid #ececec}.panel{padding:16px;background:white;border:1px solid #ececec;border-radius:12px;display:grid;gap:8px}.fields{display:grid;gap:12px}.fields label{display:grid;gap:4px}.bottom{margin-top:auto;display:grid;gap:8px}.media{background:#e0e9f7;border-radius:12px;aspect-ratio:16/9}.device{aspect-ratio:9/16;width:min(68%,232px);margin:auto}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.hint,small{color:#595959}.rail{display:flex;justify-content:space-around;gap:8px;padding:12px;border-block:1px solid #ececec;background:white}.chip{border-radius:20px;background:white;padding:4px 10px}.hero{margin:-16px -16px 0;padding:24px 16px;background:#e0e9f7;display:grid;gap:16px}.hero input{width:100%}footer{font-size:12px}
+body{background:#fbfafc}
+main{min-height:90svh}
+button.primary{background:#403082;border-color:#403082;border-radius:24px}
+.flow,.middle{display:grid;gap:14px}
+.middle{text-align:center;margin:auto}
+.hero{min-height:220px;justify-content:center;background:linear-gradient(155deg,#e8d9fb,#d1c6f6)}
+.cat-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.cat-grid h2{font-size:14px;text-align:center}
+.map{background:repeating-linear-gradient(28deg,#e6f2e5 0 39px,#fff 39px 45px,#e3ece7 45px 62px);min-height:240px;border-radius:14px;display:flex;justify-content:space-evenly;align-items:center;color:#a33e42}
+.map span:nth-child(2){transform:translateY(42px)}
+.service{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px;align-items:center;background:white;border-bottom:1px solid #eee;padding:10px 0}
+.service h2{font-size:16px}
+.month{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:6px;text-align:center}
+.month span:nth-child(3n){background:#e7e3ff;border-radius:20px}
+.empty{min-height:65svh;display:grid;align-content:center;justify-items:center;text-align:center;border:1px solid #eee;border-radius:12px;gap:8px}
+.booking-detail{background:#3f2c82;padding:12px;border-radius:12px;display:grid;gap:12px}
+.rail{flex-wrap:wrap}
+textarea{width:100%;min-height:100px;font:inherit}
+.message{min-height:52svh}
+input[type=checkbox]{min-height:20px}
+</style></head><body><main><h1>预约详情：状态、快捷操作、地图和日期</h1><div class="booking-detail"><div class="row"><span>关闭</span><span>示例日期</span></div><section class="panel"><h2>示例咨询</h2><p>示例预约状态。</p><p>示例日期和时段</p><nav class="rail" aria-label="主导航"><span>电话</span><span>消息</span><span>改期</span><span>导航</span></nav></section><div class="map" aria-label="地图与点位示意"><span>●</span><span>●</span><span>●</span></div><section class="panel"><h2>到店信息</h2><div class="row"><span>示例商家</span><span>导航</span></div><p>示例地址。</p></section><section class="panel"><h2>已预约</h2><div class="row"><span>服务项目</span><span>示例费用</span></div></section><section class="panel"><h2>日期</h2><div class="row"><span>示例预约时间</span><span>打开日历</span></div></section></div></main><footer><a href="analysis.md">页面分析</a> · <a href="https://design.aroyna.com/resources/48c48a35-94fc-4a0c-a5fd-871bdade1252.webp">原图</a></footer></body></html>

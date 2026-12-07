@@ -1,0 +1,1 @@
+{"purposes":[{"name":"device-link","count":1,"variants":[{"name":"single-code-form","project":"Pandora","title":"Device Activation","task":"输入设备显示的代码绑定设备","regions":"单栏｜主 表单→底导航","analysis":"layouts/h5/activation-page/device-link/single-code-form/pandora-108-ios/analysis.md","html":"layouts/h5/activation-page/device-link/single-code-form/pandora-108-ios/layout.html"}]}]}

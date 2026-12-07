@@ -1,0 +1,23 @@
+# Color palette
+
+Tumblr iOS，iOS App，截图 214。H5 参考，覆盖截图可见区域。[原图](https://design.aroyna.com/resources/d923eb39-dd30-4c0c-8d58-7df6153b8346.webp)
+
+## 用途与归类
+
+选择系统主题或特定调色板。选择页 → 应用配色 → 主题及解释单选。
+
+## 布局顺序
+
+标题 → 单选 → 主导航
+
+| 区块及位置 | 可见文案或字段 | 操作或状态 | 区块关系 |
+| --- | --- | --- | --- |
+| 单选 | System Default / True Blue / Dark Mode / Low-Contrast Classic / Goth/Rave / Pride | 选择一个归属列表 | 各列表名称对应一个单选项 |
+
+## 可复用细节
+
+各列表名称对应一个单选项。
+
+## 待验证
+
+照片、音轨、博客对象和互动数据采用静态示意，邮箱和密码留空。发布、支付、举报和账户删除待验证。

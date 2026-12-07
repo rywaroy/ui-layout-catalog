@@ -1,0 +1,1 @@
+{"purposes":[{"name":"验证邮箱输入","count":1,"variants":[{"name":"地址与发送","project":"TikTok","title":"Enter email address","task":"输入邮箱并发送验证邮件","regions":"单栏｜主 表单→末尾操作","analysis":"layouts/h5/认证/验证邮箱输入/地址与发送/tiktok-445-ios/analysis.md","html":"layouts/h5/认证/验证邮箱输入/地址与发送/tiktok-445-ios/layout.html"}]}]}

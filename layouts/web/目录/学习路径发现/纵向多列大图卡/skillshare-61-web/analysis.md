@@ -1,0 +1,23 @@
+# Learning Paths
+
+Skillshare Web，web，截图 61。Web 参考，覆盖截图可见区域。[原图](https://design.aroyna.com/resources/b41b7756-48c9-4f5a-9e56-dcf56546f1d3.webp)
+
+## 用途与归类
+
+比较不同主题的组合学习路径。目录 → 学习路径发现 → 纵向多列大图卡。
+
+## 布局顺序
+
+顶栏和主体工作区 → 图卡
+
+| 区块及位置 | 可见文案或字段 | 操作或状态 | 区块关系 |
+| --- | --- | --- | --- |
+| 图卡 | Adobe Photoshop / Creative Branding / Business Management / Photography Basics | 可见信息或操作 | 缩略图在上，标题居下并按重复列对齐 |
+
+## 可复用细节
+
+缩略图在上，标题居下并按重复列对齐。
+
+## 待验证
+
+视频、课程图片、学员信息和支付资料使用示例或占位。播放记录、订阅扣款、作品发布和评价提交待验证。

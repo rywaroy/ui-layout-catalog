@@ -1,0 +1,1 @@
+{"purposes":[{"name":"卖家收款空态","count":1,"variants":[{"name":"待办与开通","project":"Whop","title":"Get Paid","task":"从尚未开通收款的界面进入设置","regions":"主2栏｜主 标题；主.1 列表；主.2 图文","analysis":"layouts/web/仪表区/卖家收款空态/待办与开通/whop-205-web/analysis.md","html":"layouts/web/仪表区/卖家收款空态/待办与开通/whop-205-web/layout.html"}]}]}

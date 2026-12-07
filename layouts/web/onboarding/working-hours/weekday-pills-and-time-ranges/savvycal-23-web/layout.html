@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>工作时间设置：工作日与时间区间 · Web 布局</title><style>*{box-sizing:border-box}body{margin:0;background:#f5f5f5;color:#1f1f1f;font:15px/24px system-ui,sans-serif}main,footer{width:min(100%,480px);margin:auto;padding:16px}main{min-height:78svh;display:flex;flex-direction:column;gap:16px}h1{font-size:24px;line-height:32px;margin:0}h2{font-size:18px;line-height:26px;margin:0}h3{font-size:16px;margin:0}p{margin:0}a,button{color:#0958d9}button,input,select{font:inherit;min-height:44px;border:1px solid #898989;background:white;border-radius:8px;padding:6px 12px;min-width:0}button.primary{background:#0958d9;color:white;border-color:#0958d9}.center{text-align:center}.bar,.row{display:flex;align-items:center;justify-content:space-between;gap:12px}.row{background:white;padding:10px 12px;border-bottom:1px solid #ececec}.panel{padding:16px;background:white;border:1px solid #ececec;border-radius:12px;display:grid;gap:8px}.fields{display:grid;gap:12px}.fields label{display:grid;gap:4px}.bottom{margin-top:auto;display:grid;gap:8px}.media{background:#e0e9f7;border-radius:12px;aspect-ratio:16/9}.device{aspect-ratio:9/16;width:min(68%,232px);margin:auto}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.hint,small{color:#595959}.rail{display:flex;justify-content:space-around;gap:8px;padding:12px;border-block:1px solid #ececec;background:white}.chip{border-radius:20px;background:white;padding:4px 10px}.hero{margin:-16px -16px 0;padding:24px 16px;background:#e0e9f7;display:grid;gap:16px}.hero input{width:100%}footer{font-size:12px}
+body{background:#f8f9fb}
+main,footer{width:min(100%,1340px)}
+.split,.feature,.app,.editor{display:grid;gap:16px;align-items:start}
+.split{grid-template-columns:repeat(2,minmax(0,1fr))}
+.feature{grid-template-columns:2fr 1fr}
+.app{grid-template-columns:190px minmax(0,1fr)}
+.editor{grid-template-columns:290px minmax(0,1fr)}
+.app>section,.editor>section,.split>section,.feature>section{display:grid;gap:12px;min-width:0}
+.center{max-width:560px;width:100%;margin:40px auto;display:grid;gap:14px}
+.calendar{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));min-height:360px;background:white;border:1px solid #e3e6ed}
+.calendar>div{border-right:1px solid #ddd;padding:6px;background:repeating-linear-gradient(white 0 45px,#e7eaf0 45px 46px)}
+.calendar span{display:block;background:#dfebff;padding:5px;margin-top:75px}
+.calendar>div:nth-child(2n) span{margin-top:147px}
+.calendar.poll span{background:#ffd85a}
+.calendar.public-calendar{background:#1c2637;color:white}
+.calendar.public-calendar>div{background:repeating-linear-gradient(#1c2637 0 45px,#303e53 45px 46px)}
+.calendar.public-calendar span{color:#232b39}
+.chart{min-height:200px;background:repeating-linear-gradient(white 0 52px,#ecedf2 52px 53px);display:flex;justify-content:end;align-items:end;gap:10px;padding:10px}
+.chart i{width:24px;height:75px;background:#8da9fa}
+.chart i:nth-child(2){height:125px;background:#728eeb}
+.chart i:nth-child(3){height:170px;background:#9faefa}
+table{width:100%;border-collapse:collapse;background:white}
+td,th{padding:8px;text-align:left;border-bottom:1px solid #e5e7ee}
+textarea{min-height:100px;width:100%;font:inherit}
+.rail{flex-wrap:wrap}
+input[type=checkbox]{min-height:20px}
+@media(max-width:800px){.split,.feature,.app,.editor{grid-template-columns:1fr}}
+</style></head><body><main><div class="row"><span>SavvyCal</span><span>设置进度</span></div><section class="center"><h1>设置工作时间</h1><p>你可以之后调整每周规则。</p><section class="panel"><h2>工作日时段</h2><nav class="rail" aria-label="主导航"><span>一</span><span>二</span><span>三</span><span>四</span><span>五</span><span>六</span><span>日</span></nav><div class="grid"><label>开始<input type="time"></label><label>结束<input type="time"></label></div></section><section class="panel"><h2>其他时段</h2><nav class="rail" aria-label="主导航"><span>一</span><span>二</span><span>三</span><span>四</span><span>五</span><span>六</span><span>日</span></nav><div class="grid"><label>开始<input type="time"></label><label>结束<input type="time"></label></div></section><div class="row"><span>添加一组时间</span><span></span></div><button class="primary">下一步</button></section></main><footer><a href="analysis.md">页面分析</a> · <a href="https://design.aroyna.com/resources/bf402615-7aab-42ea-8fe3-3d22cdd800df.webp">原图</a></footer></body></html>
